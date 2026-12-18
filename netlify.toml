@@ -1,0 +1,49 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  publish = "web"
+  command = "test -s web/scenarios.json && test -s web/assets/checkout.mp4"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "no-referrer"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+
+[[redirects]]
+  from = "/healthz"
+  to = "https://paidonce-fiber.onrender.com/healthz"
+  status = 200
+
+[[redirects]]
+  from = "/api/config"
+  to = "https://paidonce-fiber.onrender.com/api/config"
+  status = 200
+
+[[redirects]]
+  from = "/api/workspace"
+  to = "https://paidonce-fiber.onrender.com/api/workspace"
+  status = 200
+
+[[redirects]]
+  from = "/api/action"
+  to = "https://paidonce-fiber.onrender.com/api/action"
+  status = 200
+
+[[redirects]]
+  from = "/api/sale"
+  to = "https://paidonce-fiber.onrender.com/api/sale"
+  status = 200
+
+[[redirects]]
+  from = "/api/redeliver"
+  to = "https://paidonce-fiber.onrender.com/api/redeliver"
+  status = 200
+
+[[redirects]]
+  from = "/api/print/:order"
+  to = "https://paidonce-fiber.onrender.com/api/print/:order"
+  status = 200

@@ -1,0 +1,21 @@
+{
+  "combinations": 173520,
+  "eligible": 50,
+  "blocked": 173470,
+  "disagreements": 0,
+  "decisions": {
+    "missing": 50,
+    "ok": 50,
+    "over": 18376,
+    "twice": 768,
+    "conflict": 117624,
+    "race": 168,
+    "unknown": 33704,
+    "short": 536,
+    "wait": 186,
+    "unbacked": 1122,
+    "held": 780,
+    "closed": 156
+  },
+  "scope": "One or two invoice attempts, 6 states, 5 sender reports, 4 amounts, hash present or missing and 0, 1 or 2 credits. All observations are synthetic. Cross-order overlap is tested separately."
+}

@@ -1,0 +1,189 @@
+{
+  "atFailure": {
+    "id": "43eba77e824b45d2bc26c2983fe5dc6e",
+    "kind": "lab",
+    "name": "Print 43EBA77E",
+    "network": "Fibd",
+    "created": "2026-12-18T04:26:17.187+00:00",
+    "orders": [
+      {
+        "id": "PO-43EBA77E",
+        "customer": "Nova Reed",
+        "due": "12500000000",
+        "credits": 0,
+        "attempts": [
+          {
+            "hash": "0x27123b8b2c0cfb520bfbd78d84895aad3547d78f21726a68666b73c0eac6f262",
+            "amount": "12500000000",
+            "state": "Paid",
+            "network": "Fibd",
+            "checked": "2026-12-18T04:26:17+00:00",
+            "sender": "Success",
+            "fee": "0"
+          }
+        ]
+      }
+    ],
+    "log": [
+      {
+        "type": "failed",
+        "time": "2026-12-18T04:26:18.531+00:00",
+        "order": "PO-43EBA77E",
+        "text": "HTTP 503. The shop rejected the first payment notification during the test outage."
+      },
+      {
+        "type": "settled",
+        "time": "2026-12-18T04:26:17.998+00:00",
+        "order": "PO-43EBA77E",
+        "text": "The buyer sent 125 test CKB. The receiving node marked this invoice Paid."
+      },
+      {
+        "type": "opened",
+        "time": "2026-12-18T04:26:17.187+00:00",
+        "order": "PO-43EBA77E",
+        "text": "The shop saved the order and its Fiber invoice before payment."
+      }
+    ],
+    "balances": {
+      "before": "0",
+      "after": "12500000000"
+    },
+    "shop": {
+      "interrupt": true,
+      "delivery": "failed",
+      "attempts": 1,
+      "edition": null,
+      "product": "Tidal Study"
+    },
+    "rev": "388e694e63e4f63fd434"
+  },
+  "afterReplay": {
+    "id": "43eba77e824b45d2bc26c2983fe5dc6e",
+    "kind": "lab",
+    "name": "Print 43EBA77E",
+    "network": "Fibd",
+    "created": "2026-12-18T04:26:17.187+00:00",
+    "orders": [
+      {
+        "id": "PO-43EBA77E",
+        "customer": "Nova Reed",
+        "due": "12500000000",
+        "credits": 1,
+        "attempts": [
+          {
+            "hash": "0x27123b8b2c0cfb520bfbd78d84895aad3547d78f21726a68666b73c0eac6f262",
+            "amount": "12500000000",
+            "state": "Paid",
+            "network": "Fibd",
+            "checked": "2026-12-18T04:26:47+00:00",
+            "sender": "Success",
+            "fee": "0"
+          }
+        ]
+      }
+    ],
+    "log": [
+      {
+        "type": "duplicate",
+        "time": "2026-12-18T04:27:02.160+00:00",
+        "order": "PO-43EBA77E",
+        "text": "HTTP 200. This order already had a print. The shop kept the same edition."
+      },
+      {
+        "type": "credit",
+        "time": "2026-12-18T04:26:47.560+00:00",
+        "order": "PO-43EBA77E",
+        "hash": "0x27123b8b2c0cfb520bfbd78d84895aad3547d78f21726a68666b73c0eac6f262",
+        "amount": "12500000000",
+        "source": "recovery",
+        "edition": "63C708E45AAA",
+        "from": 0,
+        "to": 1
+      },
+      {
+        "type": "lookup",
+        "time": "2026-12-18T04:26:47.560+00:00",
+        "order": "PO-43EBA77E",
+        "before": [
+          {
+            "hash": "0x27123b8b2c0cfb520bfbd78d84895aad3547d78f21726a68666b73c0eac6f262",
+            "amount": "12500000000",
+            "state": "Paid",
+            "network": "Fibd",
+            "checked": "2026-12-18T04:26:36+00:00",
+            "sender": "Success",
+            "fee": "0"
+          }
+        ],
+        "after": [
+          {
+            "hash": "0x27123b8b2c0cfb520bfbd78d84895aad3547d78f21726a68666b73c0eac6f262",
+            "amount": "12500000000",
+            "state": "Paid",
+            "network": "Fibd",
+            "checked": "2026-12-18T04:26:47+00:00",
+            "sender": "Success",
+            "fee": "0"
+          }
+        ]
+      },
+      {
+        "type": "lookup",
+        "time": "2026-12-18T04:26:36.075+00:00",
+        "order": "PO-43EBA77E",
+        "before": [
+          {
+            "hash": "0x27123b8b2c0cfb520bfbd78d84895aad3547d78f21726a68666b73c0eac6f262",
+            "amount": "12500000000",
+            "state": "Paid",
+            "network": "Fibd",
+            "checked": "2026-12-18T04:26:17+00:00",
+            "sender": "Success",
+            "fee": "0"
+          }
+        ],
+        "after": [
+          {
+            "hash": "0x27123b8b2c0cfb520bfbd78d84895aad3547d78f21726a68666b73c0eac6f262",
+            "amount": "12500000000",
+            "state": "Paid",
+            "network": "Fibd",
+            "checked": "2026-12-18T04:26:36+00:00",
+            "sender": "Success",
+            "fee": "0"
+          }
+        ]
+      },
+      {
+        "type": "failed",
+        "time": "2026-12-18T04:26:18.531+00:00",
+        "order": "PO-43EBA77E",
+        "text": "HTTP 503. The shop rejected the first payment notification during the test outage."
+      },
+      {
+        "type": "settled",
+        "time": "2026-12-18T04:26:17.998+00:00",
+        "order": "PO-43EBA77E",
+        "text": "The buyer sent 125 test CKB. The receiving node marked this invoice Paid."
+      },
+      {
+        "type": "opened",
+        "time": "2026-12-18T04:26:17.187+00:00",
+        "order": "PO-43EBA77E",
+        "text": "The shop saved the order and its Fiber invoice before payment."
+      }
+    ],
+    "balances": {
+      "before": "0",
+      "after": "12500000000"
+    },
+    "shop": {
+      "interrupt": true,
+      "delivery": "duplicate",
+      "attempts": 2,
+      "edition": "63C708E45AAA",
+      "product": "Tidal Study"
+    },
+    "rev": "861980df41705ee8d8c6"
+  }
+}

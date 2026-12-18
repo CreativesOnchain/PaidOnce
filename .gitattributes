@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Preserve the published bytes used by the asset verification step.
+web/** -text whitespace=cr-at-eol
+*.csv text eol=crlf
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.woff2 binary

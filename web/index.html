@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PaidOnce — Find missed Fiber payments</title>
+<meta name="description" content="Check a Fiber payment against the store’s order, record the missing credit and give the buyer a receipt.">
+<meta name="theme-color" content="#9af6cc">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="assets/DMSans.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/PlexMono.woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
+<script type="module" src="home.mjs"></script>
+</head>
+<body>
+<main>
+<section class="folio">
+ <header class="bounds">
+  <a class="logo" href="./" aria-label="PaidOnce home">PaidOnce</a>
+  <nav><a href="#story">How it works</a><a href="#questions">FAQ</a><button class="watch" data-watch><i></i>Watch demo</button></nav>
+  <a class="cta dark" href="app.html">Open app <span class="diagonal"></span></a>
+ </header>
+ <div class="hero bounds">
+  <div class="copy">
+   <h1>They paid.<br>Your store<br>missed it.</h1>
+   <p>PaidOnce finds Fiber payments your store missed. Recover an order in our test shop without charging the buyer twice. No wallet needed.</p>
+   <div class="links"><a class="cta dark start" href="app.html#lab">Try live checkout <span class="arrow"></span></a><a class="more" href="#story">How it works <span class="down"></span></a><button class="watch mini" data-watch><i></i>Watch demo</button></div>
+   <div class="opening" hidden role="status"><span>Opening the Fiber channel…</span> <a href="app.html?demo=1">Explore 96 orders</a></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+   <svg class="guilloche" viewBox="0 0 800 800"></svg>
+   <canvas id="paper" width="1440" height="1660"></canvas>
+  </div>
+ </div>
+</section>
+<section class="story" id="story">
+ <div class="bounds">
+  <div class="topic"><span>How it works</span><span class="right">Order PO-1084</span></div>
+  <div class="split">
+   <div class="guide">
+    <h2>Follow the payment.</h2>
+    <div class="steps">
+     <button aria-pressed="true"><span>01</span><strong>Find the order</strong><span class="plus"></span></button>
+     <p>Maya’s checkout closed before the store marked her order as paid. Search by her name, order number or payment hash.</p>
+     <button aria-pressed="false"><span>02</span><strong>Check what settled</strong><span class="plus"></span></button>
+     <p>Use the payment hash to check the invoice on the store’s Fiber node. Look for one paid invoice for the right amount. If another attempt is still open, wait.</p>
+     <button aria-pressed="false"><span>03</span><strong>Credit the order once</strong><span class="plus"></span></button>
+     <p>When the payment checks out and the order still shows zero credits, record one. Give the buyer a receipt with the original payment hash.</p>
+    </div>
+   </div>
+   <div class="specimen">
+    <div class="slip" aria-live="polite">
+     <div class="sliphead"><span class="logo">PaidOnce</span><span>PO-1084</span></div>
+     <p>Maya Chen</p><h3>1,250.00 <small>CKB</small></h3>
+     <dl><div><dt>Fiber invoice</dt><dd id="invoice">Unchecked</dd></div><div><dt>Store credits</dt><dd id="credits">0</dd></div></dl>
+     <b id="resolution">Check the payment</b>
+    </div>
+    <a href="app.html#sample">Inspect this example <span class="diagonal"></span></a>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="questions" class="bounds faqs"><h2>Good to know.</h2>
+ <div>
+  <details open><summary>What does a credit mean?</summary><p>It’s the store’s record that the buyer paid for this order. Recording one doesn’t move any money. In our test shop, that record unlocks a numbered print for the buyer.</p></details>
+  <details><summary>Why can’t I just look at the blockchain?</summary><p>Fiber payments happen inside payment channels. The store’s Fiber node can tell you whether an individual invoice settled. Your store’s order history tells you whether the buyer got credit for it. PaidOnce brings those records together.</p></details>
+  <details><summary>Can I use my own orders?</summary><p>Choose New batch in the app to review a CSV. The public demo keeps your CSV in your browser. To check your own invoices, run PaidOnce with your receiving node. Apply any approved corrections in your own store separately.</p></details>
+  <details><summary>What happens if a buyer paid twice?</summary><p>PaidOnce flags both payments and blocks another credit. You can inspect each invoice and save the case for follow-up. PaidOnce can’t issue refunds.</p></details>
+  <details><summary>Does the demo spend real money?</summary><p>No. Live checkout moves 125 test CKB between two Fiber nodes on a private development network. We provide the test funds. Leave the interruption switched on to recover the payment yourself. You can also explore recorded orders.</p></details>
+ </div>
+</section>
+<footer><div class="bounds"><a href="./" aria-label="PaidOnce home" class="logo">PaidOnce</a><a href="app.html" class="cta dark">Open app <span class="diagonal"></span></a></div></footer>
+</main>
+<dialog id="movie" aria-labelledby="movieTitle">
+ <div><strong id="movieTitle">Recovering a Fiber order</strong><button id="dismiss" aria-label="Close video">×</button></div>
+  <video controls playsinline preload="none" src="assets/checkout.mp4" aria-label="Captioned Fiber devnet checkout and recovery"></video>
+  <div class="moviefoot"><span id="movieStatus" role="status">Fiber devnet · Test funds</span><a href="assets/checkout.mp4" download="PaidOnce-walkthrough.mp4">Save video</a></div>
+</dialog>
+</body></html>

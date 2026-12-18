@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PaidOnce · Payment reconciliation</title>
+<meta name="description" content="Reconcile Fiber invoices and store credits. Find settled payments, check duplicate attempts and export a corrected statement.">
+<meta name="theme-color" content="#0b0e12">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="assets/DMSans.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="receipt.css">
+<link rel="stylesheet" href="counter.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<div id="app"><div class="loading"><img src="assets/mark.svg" width="50" alt="">Opening PaidOnce…</div></div>
+<dialog id="modal" aria-labelledby="dialogName"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Enable JavaScript to open your workspace.</noscript>
+</body>
+</html>

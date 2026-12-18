@@ -1,0 +1,31 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - name: Check the store, callbacks and guest sessions
+        run: python -B -m unittest discover -s tests
+      - name: Check the review rules, practice orders and scheduler
+        run: node --test tests/ledger.test.mjs tests/scenarios.test.mjs tests/monitor.test.mjs
+      - name: Compare browser and server credit decisions
+        run: python -B tests/decision_matrix.py

@@ -1,0 +1,39 @@
+{
+  "host": "https://paidonce-fiber.netlify.app/",
+  "network": "Fibd",
+  "started": "2026-12-18T04:07:52.800Z",
+  "lostResponse": {
+    "order": "PO-E4C62394",
+    "hash": "0x10bea613bdefc0939caec6ba05d05db577ef463e4a94ba294cd6dea873855ec7",
+    "amountCKB": 125,
+    "posts": 1
+  },
+  "safety": {
+    "repeatRequest": "original order",
+    "lockedDownload": 403,
+    "earlyReplay": 409,
+    "withoutConfirmation": 409,
+    "simultaneousCredits": [
+      200,
+      409
+    ],
+    "staleCredit": 409,
+    "lateNotifications": 3,
+    "credits": 1,
+    "edition": "E29AFBD8E407",
+    "printSHA256": "3176a21b5eb0a32254159f950ce4ed73d7f0bc805894f9828853cc6184977c62",
+    "auditExport": true
+  },
+  "idle": {
+    "order": "PO-01BD3910",
+    "hash": "0x6d03789198120e6baa8afc3c5ed6c50116307edbbd2d2d7b59db9e8e22c88174",
+    "left": "2026-12-18T04:08:17.549Z",
+    "homeMs": 884,
+    "checkoutVisibleMs": 2062,
+    "initialButton": "Connecting to Fiber…",
+    "fiberReadyMs": 83746,
+    "archived": true,
+    "credits": 1
+  },
+  "finished": "2026-12-18T04:25:47.258Z"
+}

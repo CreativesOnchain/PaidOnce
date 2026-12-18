@@ -1,0 +1,18 @@
+.slip{max-width:470px;margin:0 auto;background:white;color:#132d2d;border-radius:15px;text-align:center;padding:22px;border:1px solid #e4e7f1;border-top:5px solid #0fa484;box-shadow:0 3px 14px #2e419808;line-height:1.5;overflow-wrap:anywhere}
+.slip .seal{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;margin:auto;background:#e3f9f1;color:#0e9674}
+.slip h2{font-size:14px;margin:10px 0 0;letter-spacing:-.01em;font-weight:560;color:#455f5b}
+.slip .sum{font-size:32px;font-weight:660;letter-spacing:-.055em}
+.slip .sum small{font-size:16px;color:#4e6965;display:inline-block;font-weight:540;letter-spacing:-.02em}
+.slip dl{border-block:1px dashed #cdd3e4;padding:12px 0;margin:16px 0;font-size:13px}
+.slip dl div{display:flex;justify-content:space-between;gap:8px;margin:7px 0}
+.slip dt,.slip .ref{color:#526864;font-weight:465;text-align:left}
+.slip dd{font-weight:590;text-align:right;max-width:65%;margin:0}
+.slip .ref{font-size:12px}
+.slip code{display:block;word-break:break-all;color:#1c4340;margin-top:4px;font-size:12px}
+.slip footer{font-size:11.5px;color:#586d69;margin:20px 0 12px}
+.slip .word{font-size:18px;color:#037d67;font-weight:735;letter-spacing:-.05em}
+@media print{.slip{box-shadow:none}}
+
+.slip .word{display:flex;align-items:center;justify-content:center;gap:5px}
+
+.slip .signature{width:115px}
